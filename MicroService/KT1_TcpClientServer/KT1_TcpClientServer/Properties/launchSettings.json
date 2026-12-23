@@ -1,0 +1,20 @@
+{
+  "profiles": {
+    "Сервер": {
+      "commandName": "Project",
+      "commandLineArgs": "server",
+      "launchBrowser": false,
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "Development"
+      }
+    },
+    "Клиент": {
+      "commandName": "Project",
+      "commandLineArgs": "client Клиент-1",
+      "launchBrowser": false,
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}

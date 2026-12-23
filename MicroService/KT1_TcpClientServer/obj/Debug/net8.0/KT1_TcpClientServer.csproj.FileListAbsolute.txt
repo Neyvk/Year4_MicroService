@@ -1,0 +1,16 @@
+C:\Users\bebe\Documents\Course 4\MicroService\KT1_TcpClientServer\bin\Debug\net8.0\KT1_TcpClientServer.exe
+C:\Users\bebe\Documents\Course 4\MicroService\KT1_TcpClientServer\bin\Debug\net8.0\KT1_TcpClientServer.deps.json
+C:\Users\bebe\Documents\Course 4\MicroService\KT1_TcpClientServer\bin\Debug\net8.0\KT1_TcpClientServer.runtimeconfig.json
+C:\Users\bebe\Documents\Course 4\MicroService\KT1_TcpClientServer\bin\Debug\net8.0\KT1_TcpClientServer.runtimeconfig.dev.json
+C:\Users\bebe\Documents\Course 4\MicroService\KT1_TcpClientServer\bin\Debug\net8.0\KT1_TcpClientServer.dll
+C:\Users\bebe\Documents\Course 4\MicroService\KT1_TcpClientServer\bin\Debug\net8.0\KT1_TcpClientServer.pdb
+C:\Users\bebe\Documents\Course 4\MicroService\KT1_TcpClientServer\obj\Debug\net8.0\KT1_TcpClientServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bebe\Documents\Course 4\MicroService\KT1_TcpClientServer\obj\Debug\net8.0\KT1_TcpClientServer.AssemblyInfoInputs.cache
+C:\Users\bebe\Documents\Course 4\MicroService\KT1_TcpClientServer\obj\Debug\net8.0\KT1_TcpClientServer.AssemblyInfo.cs
+C:\Users\bebe\Documents\Course 4\MicroService\KT1_TcpClientServer\obj\Debug\net8.0\KT1_TcpClientServer.csproj.CoreCompileInputs.cache
+C:\Users\bebe\Documents\Course 4\MicroService\KT1_TcpClientServer\obj\Debug\net8.0\KT1_TcpClientServer.dll
+C:\Users\bebe\Documents\Course 4\MicroService\KT1_TcpClientServer\obj\Debug\net8.0\refint\KT1_TcpClientServer.dll
+C:\Users\bebe\Documents\Course 4\MicroService\KT1_TcpClientServer\obj\Debug\net8.0\KT1_TcpClientServer.pdb
+C:\Users\bebe\Documents\Course 4\MicroService\KT1_TcpClientServer\obj\Debug\net8.0\KT1_TcpClientServer.genruntimeconfig.cache
+C:\Users\bebe\Documents\Course 4\MicroService\KT1_TcpClientServer\obj\Debug\net8.0\ref\KT1_TcpClientServer.dll
+C:\Users\bebe\Documents\Course 4\MicroService\KT1_TcpClientServer\obj\Debug\net8.0\KT1_TcpC.4CD62931.Up2Date
